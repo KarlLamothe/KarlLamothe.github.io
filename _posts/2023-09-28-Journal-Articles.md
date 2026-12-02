@@ -6,13 +6,17 @@ author: Karl Lamothe
 List and links to my journal articles. Also see my [Google Scholar](https://scholar.google.com/citations?user=kU1hc6cAAAAJ&hl=en&oi=ao) or [ResearchGate](https://www.researchgate.net/profile/Karl-Lamothe) profiles.
 
 ## 2026
+### 33) Early implementation reduces offsetting risk, even for sensitive habitats and species 
+- **Authors**: Madison E. Brook, Adam S. van der Lee, <ins>Karl A. Lamothe</ins>, D. Andrew R. Drake, and Marten A. Koops
+- **Journal**: Biological Conservation
+
 ### 32) [Key considerations for decision makers and stakeholders when identifying source populations for conservation translocations of fishes](https://doi.org/10.1016/j.gecco.2026.e04423)
 - **Authors**: David B. Bunnell, Amanda S. Ackiss, Alexander J. Gatch, D. Andrew R. Drake, Andrew E. Honsey, Trevor J. Krabbenhoft, William L. Stacy-Duffy, Randall M. Claramunt, Roger Gordon, Meredith L. Bartron, John M. Dettmers, Erin S. Dunlop, Joshua P. Egan, <ins>Karl A. Lamothe</ins>, Seth Moore, Andrew M. Muir, Jason Robinson, and Chris C. Wilson
-- **Journal**: Global Ecology and Conservation
+- **Journal**: Global Ecology and Conservation, 71, e04423
 
 ### 31) [Evidence-to-decision framework using expert elicitation for conservation translocation decision-making](https://doi.org/10.3354/esr01541)
 - **Authors**: <ins>Karl A. Lamothe</ins>, Todd J. Morris, and D. Andrew R. Drake
-- **Journal**: Endangered Species Research
+- **Journal**: Endangered Species Research, 61, esr01541
 
 ### 30) [Comparison of conventional, rake, and sonar-based biophysical habitat measurements in a shallow Ontario river](https://doi.org/10.1002/rra.70120)
 - **Authors**: <ins>Karl A. Lamothe</ins>, Jason Barnucz, and D. Andrew R. Drake
