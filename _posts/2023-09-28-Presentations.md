@@ -4,7 +4,7 @@ title: Presentations
 author: Karl Lamothe
 ---
 List of my presentations (or contributions to).
-https://github.com/KarlLamothe/KarlLamothe.github.io/blob/master/_posts/2023-09-28-Presentations.md
+
 ## 2027
 ### 63) Society of Canadian Aquatic Sciences Annual Meeting
   - Victoria, British Columbia, Canada; February 2027
