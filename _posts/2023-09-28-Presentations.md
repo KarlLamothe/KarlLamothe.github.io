@@ -4,8 +4,17 @@ title: Presentations
 author: Karl Lamothe
 ---
 List of my presentations (or contributions to).
+https://github.com/KarlLamothe/KarlLamothe.github.io/blob/master/_posts/2023-09-28-Presentations.md
+## 2027
+### 63) Society of Canadian Aquatic Sciences Annual Meeting
+  - Victoria, British Columbia, Canada; February 2027
+  - Oral presentation: "Conservation Translocations of Freshwater Species in Canada: Assessment to Implementation"
 
 ## 2026
+### 62) Fisheries and Oceans Canada 2026 SARP-Science Coordination Meeting
+  - Burlington, Ontario, Canada: November 2026
+  - Invited oral presentation: "My Venture into ShinyApp Development"
+
 ### 61) Fisheries and Oceans Canada 2026 Spring Science Showcase
   - Virtual; February 2026
   - Invited oral presentation: "Monitoring Small-bodied, SARA-listed Fishes: Lessons Learned from Silver Shiner and Redside Dace"
