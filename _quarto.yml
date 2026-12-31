@@ -1,12 +1,13 @@
 project:
   type: website
-  output-dir: docs
+  output-dir: _site
 
 website:
   title: "Karl Lamothe"
   description: "Aquatic Science Biologist, Fisheries and Oceans Canada. Research on freshwater fish conservation, species reintroduction and monitoring."
   favicon: images/Headshot2.jpg
-  open-graph: true
+  open-graph: {image: images/Headshot2.jpg}
+  site-url: https://karllamothe.github.io
   navbar:
     background: "#0b3c49"
     foreground: "#ffffff"

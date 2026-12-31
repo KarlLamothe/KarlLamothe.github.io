@@ -6,7 +6,7 @@
   --muted: #5b6b70;
 }
 
-body { color: var(--ink); font-family: "Inter", system-ui, sans-serif; }
+body { color: var(--ink); system-ui, sans-serif; }
 h1, h2, h3 { color: var(--deep); font-weight: 600; letter-spacing: -0.01em; }
 a { color: var(--teal); }
 
@@ -26,7 +26,8 @@ a { color: var(--teal); }
   color: #fff; text-decoration: none; font-size: .95rem; }
 .hero .btn:hover { background: #fff; color: var(--deep); }
 
-.grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.card-grid { display: grid; gap: 1.2rem; margin-bottom: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
 .card-link { display: block; padding: 1.4rem; background: var(--foam);
   border-radius: 12px; border: 1px solid #d3e6e6; text-decoration: none;
   transition: transform .15s, box-shadow .15s; }

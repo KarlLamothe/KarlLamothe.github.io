@@ -1,10 +1,11 @@
 ---
 title: ""
+pagetitle: "Karl Lamothe | Aquatic Science Biologist"
 page-layout: full
 ---
 
 ::: {.hero}
-![](images/Headshot2.jpg)
+![Photo of Karl Lamothe](images/Headshot2.jpg)
 
 ::: {}
 # Karl Lamothe
@@ -12,10 +13,11 @@ page-layout: full
 
 Research on freshwater fish ecology, conservation translocations, and open-access analytical tools.
 
-<a class="btn" href="https://scholar.google.com/citations?hl=en&user=kU1hc6cAAAAJ">Google Scholar</a>
-<a class="btn" href="https://www.researchgate.net/profile/Karl-Lamothe?ev=hdr_xprf">ResearchGate</a>
+<a class="btn" target="_blank" rel="noopener" href="https://scholar.google.com/citations?hl=en&user=kU1hc6cAAAAJ">Google Scholar</a>
+<a class="btn" target="_blank" rel="noopener" href="https://www.researchgate.net/profile/Karl-Lamothe">ResearchGate</a>
 :::
 :::
+
 ## About
 
 I am an Aquatic Science Biologist with Fisheries and Oceans Canada at the Great Lakes Laboratory for Fisheries and Aquatic Sciences. My research is directed toward informing the recovery and management of freshwater fishes listed in Canada. Themes of my research include species reintroduction, monitoring program design, and improving our understanding of species-habitat associations, all to inform the conservation of freshwater fishes.
@@ -23,7 +25,7 @@ I am an Aquatic Science Biologist with Fisheries and Oceans Canada at the Great 
 ## Explore
 
 ```{=html}
-<div class="grid">
+<div class="card-grid">
   <a class="card-link" href="research.html"><h3>Conservation Translocations</h3><p>Eastern Sand Darter reintroduction and related research.</p></a>
   <a class="card-link" href="publications.html"><h3>Journal Articles</h3><p>Peer-reviewed publications.</p></a>
   <a class="card-link" href="reports.html"><h3>Government Reports</h3><p>Technical and advisory reports.</p></a>
