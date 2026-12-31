@@ -5,7 +5,7 @@ page-layout: full
 ---
 
 ::: {.hero}
-![Photo of Karl Lamothe](images/Headshot2.jpg)
+![Photo of Karl Lamothe](images/Headshot2-400.jpg)
 
 ::: {}
 # Karl Lamothe
