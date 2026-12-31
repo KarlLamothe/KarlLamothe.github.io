@@ -34,3 +34,8 @@ format:
     css: styles.css
     link-external-newwindow: true
     link-external-icon: false
+    grid:
+      sidebar-width: 0px
+      body-width: 1100px
+      margin-width: 220px
+      gutter-width: 2rem
