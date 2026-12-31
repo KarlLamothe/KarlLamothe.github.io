@@ -7,6 +7,7 @@ format:
     toc-title: "Years"
     smooth-scroll: true
     toc-depth: 2
+    body-classes: entry-list
 ---
 List and links to my government reports.
 

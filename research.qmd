@@ -4,6 +4,7 @@ page-layout: article
 format: 
   html: 
     smooth-scroll: true
+    body-classes: entry-list
 ---
 
 Research done in support of conservation translocations, including for Eastern Sand Darter.

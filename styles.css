@@ -46,3 +46,29 @@ a { color: var(--teal); }
 .btn-solid { display: inline-block; padding: .45rem 1.1rem; background: var(--deep);
   color: #fff !important; border-radius: 999px; text-decoration: none; font-size: .92rem; }
 .btn-solid:hover { background: var(--teal); }
+
+/* Entry cards on Publications, Presentations, Reports */
+body.entry-list main.content h3 {
+  margin-top: 1.2rem;
+  margin-bottom: 0;
+  padding: 0.9rem 1.1rem 0.4rem;
+  background: var(--foam);
+  border: 1px solid #d3e6e6;
+  border-bottom: none;
+  border-left: 4px solid var(--teal);
+  border-radius: 8px 8px 0 0;
+  font-size: 1.1rem;
+  color: var(--deep);
+}
+
+body.entry-list main.content h3 + ul {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0.2rem 1.1rem 0.9rem 2.2rem;
+  background: var(--foam);
+  border: 1px solid #d3e6e6;
+  border-top: none;
+  border-left: 4px solid var(--teal);
+  border-radius: 0 0 8px 8px;
+  color: #3d5a60;
+}
