@@ -1,0 +1,132 @@
+// Home Header
+//
+// Styles for the home header.
+
+.home-header-bar {
+  width: 100%;
+  height: 100%;
+
+  -webkit-box-shadow: 0 1em 1em -.9em var(--border-color);
+     -moz-box-shadow: 0 1em 1em -.9em var(--border-color);
+          box-shadow: 0 1em 1em -.9em var(--border-color);
+}
+
+.home-header-menu {
+  a {
+    border-bottom: 1px solid rgba(0, 0, 0, 0);
+
+    &:hover,
+    &:focus {
+      color: inherit;
+      background-color: inherit;
+      border-bottom-color: var(--link-color);
+    }
+  }
+
+  .current-item {
+    border-bottom-color: var(--link-color);
+  }
+}
+
+.research-index {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid #ccc;
+}
+
+.research-card {
+  display: block;
+  padding: 1.1rem 0.25rem;
+  border-bottom: 1px solid #ccc;
+  color: inherit;
+  text-decoration: none;
+  transition: background 0.15s;
+
+  &:hover { background: rgba(0, 0, 0, 0.03); }
+}
+
+.research-card-title {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: rgb(40, 73, 77);
+}
+
+.research-card-desc {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.dash {
+  --card-bg: #ffffff;
+  --card-border: #e3e8ec;
+  --card-title: #1f4e5a;
+  --card-text: #55636b;
+  --accent: #2a8fa3;
+  --shadow: 0 1px 3px rgba(0,0,0,.08);
+  --shadow-hover: 0 8px 24px rgba(0,0,0,.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  .dash {
+    --card-bg: #262b31;
+    --card-border: #3a424b;
+    --card-title: #e8f1f4;
+    --card-text: #a9b6bd;
+    --accent: #5cc4d8;
+    --shadow: 0 1px 3px rgba(0,0,0,.4);
+    --shadow-hover: 0 8px 24px rgba(0,0,0,.55);
+  }
+}
+
+.dash-intro {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--card-text);
+  margin: 0 0 1.75rem;
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+}
+
+.dash-card {
+  display: block;
+  padding: 1.4rem 1.25rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--accent);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  h3 {
+    margin: .6rem 0 .35rem;
+    font-size: 1.1rem;
+    color: var(--card-title);
+  }
+
+  p {
+    margin: 0;
+    font-size: .9rem;
+    line-height: 1.45;
+    color: var(--card-text);
+  }
+}
+
+.dash-icon {
+  font-size: 1.6rem;
+  color: var(--accent);
+}
