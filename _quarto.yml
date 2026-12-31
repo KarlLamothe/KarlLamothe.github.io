@@ -31,3 +31,5 @@ format:
   html:
     theme: cosmo
     css: styles.css
+    link-external-newwindow: true
+    link-external-icon: false
