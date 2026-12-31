@@ -1,0 +1,31 @@
+---
+title: "Shiny Apps"
+page-layout: article
+format: 
+  html: 
+    smooth-scroll: true
+---
+
+Open-access R Shiny applications I've developed.
+
+```{=html}
+<div class="app-list">
+
+  <div class="app-card">
+    <h2>Expert Elicitation Tool</h2>
+    <div class="tags"><span>R Shiny</span><span>Decision Analysis</span><span>Scientific Facilitation</span></div>
+    <p>An interactive application to support expert elicitation workshops and structured decision-making. It helps facilitators and participants summarize, aggregate, and visualize expert judgments, highlighting agreement, uncertainty and divergence, in real time, to support consensus-building during meetings.</p>
+    <p class="features"><b>Key features:</b> Expert opinion aggregation • Real-time visualization • Summary statistics • Consensus support • Meeting facilitation tools</p>
+    <a class="btn-solid" href="https://github.com/KarlLamothe/Expert-Elicitation-ShinyApp">View on GitHub</a>
+  </div>
+
+  <div class="app-card">
+    <h2>SAR Freshwater Fish Species Explorer</h2>
+    <div class="tags"><span>R Shiny</span><span>Conservation Science</span><span>Decision Support</span></div>
+    <p>An interactive application for exploring Canadian species listed under the <i>Species at Risk Act</i>, built from the SAR Registry. It combines species profiles, recovery planning information, threat assessments, and supporting documents in one interface, with filtering by taxon, SARA status, range, species, and designatable unit.</p>
+    <p class="features"><b>Key features:</b> Species profiles • Recovery planning summaries • Geographic filtering • Document explorer</p>
+    <a class="btn-solid" href="https://github.com/KarlLamothe/DFO-SAR-Intelligence-Tool">View on GitHub</a>
+  </div>
+
+</div>
+```

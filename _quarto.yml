@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Karl Lamothe"
+  description: "Aquatic Science Biologist, Fisheries and Oceans Canada. Research on freshwater fish conservation, species reintroduction and monitoring."
+  favicon: images/Headshot2.jpg
+  open-graph: true
+  navbar:
+    background: "#0b3c49"
+    foreground: "#ffffff"
+    right:
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Presentations"
+        href: presentations.qmd
+      - text: "Reports"
+        href: reports.qmd
+      - text: "Shiny Apps"
+        href: apps.qmd
+      - icon: github
+        href: https://github.com/KarlLamothe
+      - icon: linkedin
+        href: https://www.linkedin.com/in/karl-lamothe-a7415a7b/
+      - icon: envelope
+        href: mailto:karl.lamothe07@gmail.com
+  page-footer: "© 2026 Karl Lamothe"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
