@@ -1,0 +1,33 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero}
+![](images/Headshot2.jpg)
+
+::: {}
+# Karl Lamothe
+<div class="role">Aquatic Science Biologist</div>
+
+Research on freshwater fish ecology, conservation translocations, and open-access analytical tools.
+
+<a class="btn" href="https://scholar.google.com/citations?hl=en&user=kU1hc6cAAAAJ">Google Scholar</a>
+<a class="btn" href="https://www.researchgate.net/profile/Karl-Lamothe?ev=hdr_xprf">ResearchGate</a>
+:::
+:::
+## About
+
+I am an Aquatic Science Biologist with Fisheries and Oceans Canada at the Great Lakes Laboratory for Fisheries and Aquatic Sciences. My research is directed toward informing the recovery and management of freshwater fishes listed in Canada. Themes of my research include species reintroduction, monitoring program design, and improving our understanding of species-habitat associations, all to inform the conservation of freshwater fishes.
+
+## Explore
+
+```{=html}
+<div class="grid">
+  <a class="card-link" href="research.html"><h3>Conservation Translocations</h3><p>Eastern Sand Darter reintroduction and related research.</p></a>
+  <a class="card-link" href="publications.html"><h3>Journal Articles</h3><p>Peer-reviewed publications.</p></a>
+  <a class="card-link" href="reports.html"><h3>Government Reports</h3><p>Technical and advisory reports.</p></a>
+  <a class="card-link" href="apps.html"><h3>Shiny Apps</h3><p>Open-access interactive R tools.</p></a>
+  <a class="card-link" href="presentations.html"><h3>Presentations</h3><p>Talks and posters.</p></a>
+</div>
+```
