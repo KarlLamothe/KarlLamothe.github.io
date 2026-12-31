@@ -4,11 +4,41 @@ layout: default
 
 {% include home-header.html %}
 
-<div class="research-index">
-  {% for post in paginator.posts %}
-  <a class="research-card" href="{{ post.url | relative_url }}">
-    <span class="research-card-title">{{ post.title }}</span>
-    <span class="research-card-desc">{{ post.excerpt | strip_html | truncatewords: 20 }}</span>
-  </a>
-  {% endfor %}
+<div class="dash">
+  <p class="dash-intro">
+    Research on freshwater fish ecology, conservation translocations, and
+    open-access analytical tools.
+  </p>
+
+  <div class="dash-grid">
+    <a class="dash-card" href="/2026/10/23/ShinyApps.html">
+      <i class="fas fa-chart-line dash-icon"></i>
+      <h3>Shiny Apps</h3>
+      <p>Open-access interactive R tools for analysis and visualization.</p>
+    </a>
+
+    <a class="dash-card" href="/2026/10/05/eastern-sand-darter-research.html">
+      <i class="fas fa-fish dash-icon"></i>
+      <h3>Conservation Translocations</h3>
+      <p>Eastern Sand Darter reintroduction and translocation research.</p>
+    </a>
+
+    <a class="dash-card" href="/2023/09/28/Journal-Articles.html">
+      <i class="fas fa-book-open dash-icon"></i>
+      <h3>Journal Articles</h3>
+      <p>Peer-reviewed publications. See also Google Scholar and ResearchGate.</p>
+    </a>
+
+    <a class="dash-card" href="/2023/09/28/Presentations.html">
+      <i class="fas fa-chalkboard-teacher dash-icon"></i>
+      <h3>Presentations</h3>
+      <p>Conference talks and posters, including contributions.</p>
+    </a>
+
+    <a class="dash-card" href="/2023/09/28/Government-Reports.html">
+      <i class="fas fa-file-alt dash-icon"></i>
+      <h3>Government Reports</h3>
+      <p>Technical and science advisory reports.</p>
+    </a>
+  </div>
 </div>
